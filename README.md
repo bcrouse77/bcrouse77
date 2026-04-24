@@ -1,4 +1,5 @@
 ## Hi there 👋
+## I've just been brought into the process of integrating AI bots into our lives.  Here's to success and bots that love us. 
 
 <!--
 **bcrouse77/bcrouse77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
